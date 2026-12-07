@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>nguyenthannew.tech — Technology, AI &amp; Digital Engineering</title>
+  <meta name="description" content="nguyenthannew.tech — Nền tảng công nghệ, phát triển phần mềm, giải pháp AI và cổng thành viên." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Floating Neumorphic Ambient Spheres (background decorative accents) -->
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="sphere sphere-1"></span>
+    <span class="sphere sphere-2"></span>
+    <span class="sphere sphere-3"></span>
+    <span class="sphere sphere-4"></span>
+    <span class="sphere sphere-5"></span>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="navbar-wrap">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="#home" class="brand" aria-label="nguyenthannew.tech home">
+        <span class="brand-badge neu-circle-sm">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">nguyenthannew</span><span class="brand-tld">.tech</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-i18n="nav.home">Trang chủ</a></li>
+        <li><a href="#services" class="nav-link" data-i18n="nav.services">Giải pháp</a></li>
+        <li><a href="#projects" class="nav-link" data-i18n="nav.projects">Dự án</a></li>
+        <li><a href="#stack" class="nav-link" data-i18n="nav.stack">Công nghệ</a></li>
+        <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Liên hệ</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Bilingual Toggle -->
+        <div class="lang-switch neu-inset-sm" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="vi">VI</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+
+        <a href="#portal" class="btn-neu btn-neu-accent nav-portal-btn" id="navPortalBtn" data-i18n="nav.portal">Đăng nhập</a>
+
+        <button type="button" class="menu-toggle neu-circle-sm" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero + Signature Neumorphic Auth Portal -->
+    <section id="home" class="hero-section container">
+      <div class="hero-grid">
+        <!-- Left: Brand & Tech Identity -->
+        <div class="hero-content">
+          <div class="hero-pill neu-out-sm">
+            <span class="status-dot"></span>
+            <span data-i18n="hero.badge">Cloud • AI Engineering • Soft UI</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span data-i18n="hero.titleLead">Kiến tạo hệ thống số cho</span>
+            <span class="accent-text">nguyenthannew.tech</span>
+          </h1>
+
+          <p class="hero-desc" data-i18n="hero.desc">
+            Không gian công nghệ cá nhân kết hợp phát triển Web hiệu năng cao, giải pháp AI tự động hóa và trải nghiệm giao diện tinh gọn chuẩn Neumorphism.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#projects" class="btn-neu btn-neu-accent btn-lg" data-i18n="hero.ctaProjects">Khám phá dự án</a>
+            <a href="#contact" class="btn-neu btn-lg" data-i18n="hero.ctaContact">Hợp tác &amp; Liên hệ</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-card neu-out-sm">
+              <strong class="metric-value">24+</strong>
+              <span class="metric-label" data-i18n="hero.metric1">Sản phẩm &amp; API</span>
+            </div>
+            <div class="metric-card neu-out-sm">
+              <strong class="metric-value">99.9%</strong>
+              <span class="metric-label" data-i18n="hero.metric2">Độ ổn định hệ thống</span>
+            </div>
+            <div class="metric-card neu-out-sm">
+              <strong class="metric-value">Full-Stack</strong>
+              <span class="metric-label" data-i18n="hero.metric3">Web • Mobile • AI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Signature Neumorphic Auth Card (faithful to reference design) -->
+        <div class="portal-stage" id="portal">
+          <span class="portal-orb orb-top-left" aria-hidden="true"></span>
+          <span class="portal-orb orb-mid-right" aria-hidden="true"></span>
+          <span class="portal-orb orb-bottom-right" aria-hidden="true"></span>
+
+          <div class="auth-card neu-card" id="authCard">
+            <!-- Top Circular Icon Badge -->
+            <div class="auth-avatar neu-circle-lg">
+              <svg id="authBadgeIcon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17 9h-1V7a4 4 0 0 0-8 0v2H7a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2Zm-7-2a2 2 0 1 1 4 0v2h-4V7Zm3 7.73V17a1 1 0 1 1-2 0v-2.27a1.75 1.75 0 1 1 2 0Z"/>
+              </svg>
+            </div>
+
+            <!-- VIEW 1: LOGIN (Default, matching screenshot) -->
+            <form class="auth-view active" id="loginForm" novalidate>
+              <h2 class="auth-title" data-i18n="auth.loginTitle">Chào mừng</h2>
+              <p class="auth-subtitle" data-i18n="auth.loginSubtitle">Đăng nhập để tiếp tục hành trình</p>
+
+              <div class="neu-field-group">
+                <div class="neu-input-box neu-inset">
+                  <input type="email" id="loginEmail" class="neu-input" placeholder=" " autocomplete="email" required />
+                  <label for="loginEmail" class="neu-float-label" data-i18n="auth.emailLabel">Địa chỉ Email</label>
+                  <span class="focus-line"></span>
+                </div>
+              </div>
+
+              <div class="neu-field-group">
+                <div class="neu-input-box neu-inset has-toggle">
+                  <input type="password" id="loginPassword" class="neu-input" placeholder=" " autocomplete="current-password" required />
+                  <label for="loginPassword" class="neu-float-label" data-i18n="auth.passwordLabel">Mật khẩu</label>
+                  <button type="button" class="toggle-visibility" data-target="loginPassword" aria-label="Show password">
+                    <svg class="icon-eye" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 5C6.5 5 2 9.5 1 12c1 2.5 5.5 7 11 7s10-4.5 11-7c-1-2.5-5.5-7-11-7Zm0 11.5A4.5 4.5 0 1 1 12 7.5a4.5 4.5 0 0 1 0 9Zm0-7a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Z"/>
+                    </svg>
+                  </button>
+                  <span class="focus-line"></span>
+                </div>
+              </div>
+
+              <div class="auth-options-row">
+                <label class="neu-checkbox-wrap">
+                  <input type="checkbox" id="rememberMe" />
+                  <span class="neu-checkbox neu-inset-xs" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                  </span>
+                  <span class="checkbox-label" data-i18n="auth.remember">Ghi nhớ tôi</span>
+                </label>
+
+                <button type="button" class="text-link" id="goForgotBtn" data-i18n="auth.forgot">Quên mật khẩu?</button>
+              </div>
+
+              <button type="submit" class="btn-neu btn-neu-submit" data-i18n="auth.loginBtn">Đăng nhập</button>
+
+              <div class="auth-footer-row">
+                <span class="auth-footer-text" data-i18n="auth.noAccount">Chưa có tài khoản?</span>
+                <button type="button" class="neu-circle-btn" id="goRegisterBtn" aria-label="Create account">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                  </svg>
+                </button>
+              </div>
+            </form>
+
+            <!-- VIEW 2: REGISTER -->
+            <form class="auth-view" id="registerForm" novalidate>
+              <h2 class="auth-title" data-i18n="auth.regTitle">Tạo tài khoản</h2>
+              <p class="auth-subtitle" data-i18n="auth.regSubtitle">Tham gia hệ sinh thái nguyenthannew.tech</p>
+
+              <div class="neu-field-group">
+                <div class="neu-input-box neu-inset">
+                  <input type="text" id="regName" class="neu-input" placeholder=" " autocomplete="name" required />
+                  <label for="regName" class="neu-float-label" data-i18n="auth.nameLabel">Họ và tên</label>
+                  <span class="focus-line"></span>
+                </div>
+              </div>
+
+              <div class="neu-field-group">
+                <div class="neu-input-box neu-inset">
+                  <input type="email" id="regEmail" class="neu-input" placeholder=" " autocomplete="email" required />
+                  <label for="regEmail" class="neu-float-label" data-i18n="auth.emailLabel">Địa chỉ Email</label>
+                  <span class="focus-line"></span>
+                </div>
+              </div>
+
+              <div class="neu-field-group">
+                <div class="neu-input-box neu-inset has-toggle">
+                  <input type="password" id="regPassword" class="neu-input" placeholder=" " autocomplete="new-password" required />
+                  <label for="regPassword" class="neu-float-label" data-i18n="auth.passwordLabel">Mật khẩu</label>
+                  <button type="button" class="toggle-visibility" data-target="regPassword" aria-label="Show password">
+                    <svg class="icon-eye" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 5C6.5 5 2 9.5 1 12c1 2.5 5.5 7 11 7s10-4.5 11-7c-1-2.5-5.5-7-11-7Zm0 11.5A4.5 4.5 0 1 1 12 7.5a4.5 4.5 0 0 1 0 9Zm0-7a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Z"/>
+                    </svg>
+                  </button>
+                  <span class="focus-line"></span>
+                </div>
+              </div>
+
+              <button type="submit" class="btn-neu btn-neu-submit" data-i18n="auth.regBtn">Đăng ký ngay</button>
+
+              <div class="auth-footer-row">
+                <span class="auth-footer-text" data-i18n="auth.hasAccount">Đã có tài khoản?</span>
+                <button type="button" class="neu-circle-btn back-login-btn" aria-label="Back to login">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </form>
+
+            <!-- VIEW 3: FORGOT PASSWORD -->
+            <form class="auth-view" id="forgotForm" novalidate>
+              <h2 class="auth-title" data-i18n="auth.forgotTitle">Khôi phục</h2>
+              <p class="auth-subtitle" data-i18n="auth.forgotSubtitle">Nhập email để nhận liên kết đặt lại mật khẩu</p>
+
+              <div class="neu-field-group">
+                <div class="neu-input-box neu-inset">
+                  <input type="email" id="forgotEmail" class="neu-input" placeholder=" " autocomplete="email" required />
+                  <label for="forgotEmail" class="neu-float-label" data-i18n="auth.emailLabel">Địa chỉ Email</label>
+                  <span class="focus-line"></span>
+                </div>
+              </div>
+
+              <button type="submit" class="btn-neu btn-neu-submit" data-i18n="auth.forgotBtn">Gửi liên kết</button>
+
+              <div class="auth-footer-row">
+                <span class="auth-footer-text" data-i18n="auth.remembered">Đã nhớ mật khẩu?</span>
+                <button type="button" class="neu-circle-btn back-login-btn" aria-label="Back to login">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </form>
+
+            <!-- VIEW 4: AUTHENTICATED SESSION -->
+            <div class="auth-view" id="sessionView">
+              <h2 class="auth-title" id="sessionUserName">Member</h2>
+              <p class="auth-subtitle" id="sessionUserEmail">member@nguyenthannew.tech</p>
+
+              <div class="session-panel neu-inset">
+                <div class="session-row">
+                  <span data-i18n="auth.sessionStatus">Trạng thái</span>
+                  <span class="badge-online" data-i18n="auth.sessionOnline">Đang kết nối</span>
+                </div>
+                <div class="session-row">
+                  <span data-i18n="auth.sessionRole">Quyền truy cập</span>
+                  <strong>Workspace Member</strong>
+                </div>
+              </div>
+
+              <a href="#projects" class="btn-neu btn-neu-submit" data-i18n="auth.goWorkspace">Mở không gian dự án</a>
+
+              <div class="auth-footer-row">
+                <span class="auth-footer-text" data-i18n="auth.logoutPrompt">Kết thúc phiên?</span>
+                <button type="button" class="neu-circle-btn" id="logoutBtn" aria-label="Sign out">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                    <polyline points="16 17 21 12 16 7"></polyline>
+                    <line x1="21" y1="12" x2="9" y2="12"></line>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- Inline Feedback Banner inside Card -->
+            <div class="auth-feedback" id="authFeedback" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services & Solutions -->
+    <section id="services" class="section container">
+      <div class="section-header">
+        <span class="section-tag neu-inset-sm" data-i18n="services.tag">Năng lực cốt lõi</span>
+        <h2 class="section-title" data-i18n="services.title">Giải pháp &amp; Dịch vụ công nghệ</h2>
+        <p class="section-subtitle" data-i18n="services.subtitle">Thiết kế đồng bộ từ kiến trúc hạ tầng đến trải nghiệm người dùng mềm mại, tốc độ cao.</p>
+      </div>
+
+      <div class="cards-grid services-grid">
+        <article class="service-card neu-card-sm">
+          <div class="service-icon neu-circle-md">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+              <line x1="12" y1="17" x2="12" y2="21"></line>
+            </svg>
+          </div>
+          <h3 data-i18n="services.s1Title">Web &amp; Cloud Platform</h3>
+          <p data-i18n="services.s1Desc">Xây dựng hệ thống web hiện đại, API bảo mật cao, tối ưu SEO và hiệu năng tải trang tức thì.</p>
+        </article>
+
+        <article class="service-card neu-card-sm">
+          <div class="service-icon neu-circle-md">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2a4 4 0 0 1 4 4v2h2a2 2 0 0 1 2 2v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-6a2 2 0 0 1 2-2h2V6a4 4 0 0 1 4-4Z"></path>
+              <circle cx="9.5" cy="13.5" r="1"></circle>
+              <circle cx="14.5" cy="13.5" r="1"></circle>
+            </svg>
+          </div>
+          <h3 data-i18n="services.s2Title">AI &amp; Tự động hóa</h3>
+          <p data-i18n="services.s2Desc">Tích hợp trợ lý AI, xử lý ngôn ngữ, tự động hóa quy trình làm việc và chạy mô hình cục bộ.</p>
+        </article>
+
+        <article class="service-card neu-card-sm">
+          <div class="service-icon neu-circle-md">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="6" y="2" width="12" height="20" rx="3"></rect>
+              <line x1="12" y1="18" x2="12.01" y2="18"></line>
+            </svg>
+          </div>
+          <h3 data-i18n="services.s3Title">Ứng dụng Mobile Native</h3>
+          <p data-i18n="services.s3Desc">Phát triển ứng dụng Android mượt mà với Jetpack Compose, tối ưu bộ nhớ và hoạt động offline.</p>
+        </article>
+
+        <article class="service-card neu-card-sm">
+          <div class="service-icon neu-circle-md">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="3"></circle>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.86 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"></path>
+            </svg>
+          </div>
+          <h3 data-i18n="services.s4Title">UI/UX Design System</h3>
+          <p data-i18n="services.s4Desc">Xây dựng hệ thống thiết kế nhất quán: Soft UI / Neumorphism, Glassmorphism và micro-interactions.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects" class="section container">
+      <div class="section-header">
+        <span class="section-tag neu-inset-sm" data-i18n="projects.tag">Danh mục sản phẩm</span>
+        <h2 class="section-title" data-i18n="projects.title">Dự án tiêu biểu</h2>
+        <p class="section-subtitle" data-i18n="projects.subtitle">Các nền tảng và công cụ thực chiến được phát triển tại hệ sinh thái nguyenthannew.tech.</p>
+      </div>
+
+      <div class="filter-bar neu-inset-sm" role="tablist" aria-label="Project categories">
+        <button type="button" class="filter-btn active" data-filter="all" data-i18n="projects.filterAll">Tất cả</button>
+        <button type="button" class="filter-btn" data-filter="web" data-i18n="projects.filterWeb">Web &amp; Cloud</button>
+        <button type="button" class="filter-btn" data-filter="ai" data-i18n="projects.filterAi">AI &amp; Data</button>
+        <button type="button" class="filter-btn" data-filter="mobile" data-i18n="projects.filterMobile">Mobile</button>
+      </div>
+
+      <div class="cards-grid projects-grid" id="projectsGrid">
+        <article class="project-card neu-card-sm" data-category="web" data-project="cloud-portal">
+          <div class="project-top">
+            <span class="project-cat neu-inset-xs">Web &amp; Cloud</span>
+            <span class="project-year">2026</span>
+          </div>
+          <h3 data-i18n="projects.p1Title">NT Auth &amp; Cloud Gateway</h3>
+          <p data-i18n="projects.p1Desc">Cổng xác thực SSO, quản lý phiên truy cập và bảng điều khiển dịch vụ với giao diện Neumorphism tinh gọn.</p>
+          <div class="tag-row">
+            <span class="chip neu-inset-xs">HTML5</span>
+            <span class="chip neu-inset-xs">Zero-Trust</span>
+            <span class="chip neu-inset-xs">REST API</span>
+          </div>
+          <button type="button" class="btn-neu btn-detail" data-project="cloud-portal" data-i18n="projects.viewDetail">Xem chi tiết</button>
+        </article>
+
+        <article class="project-card neu-card-sm" data-category="ai" data-project="local-ai">
+          <div class="project-top">
+            <span class="project-cat neu-inset-xs">AI &amp; Data</span>
+            <span class="project-year">2026</span>
+          </div>
+          <h3 data-i18n="projects.p2Title">Edge AI Studio</h3>
+          <p data-i18n="projects.p2Desc">Trợ lý AI xử lý cục bộ trên thiết bị, hỗ trợ tóm tắt tài liệu, sinh mã nguồn và tự động hóa tác vụ.</p>
+          <div class="tag-row">
+            <span class="chip neu-inset-xs">On-Device AI</span>
+            <span class="chip neu-inset-xs">Workflow</span>
+            <span class="chip neu-inset-xs">RAG</span>
+          </div>
+          <button type="button" class="btn-neu btn-detail" data-project="local-ai" data-i18n="projects.viewDetail">Xem chi tiết</button>
+        </article>
+
+        <article class="project-card neu-card-sm" data-category="mobile" data-project="mobile-suite">
+          <div class="project-top">
+            <span class="project-cat neu-inset-xs">Mobile</span>
+            <span class="project-year">2026</span>
+          </div>
+          <h3 data-i18n="projects.p3Title">Android Vitals Suite</h3>
+          <p data-i18n="projects.p3Desc">Bộ ứng dụng di động tối ưu hiệu năng cho từng phân khúc RAM với giao diện Compose mượt mà.</p>
+          <div class="tag-row">
+            <span class="chip neu-inset-xs">Kotlin</span>
+            <span class="chip neu-inset-xs">Compose</span>
+            <span class="chip neu-inset-xs">Offline-First</span>
+          </div>
+          <button type="button" class="btn-neu btn-detail" data-project="mobile-suite" data-i18n="projects.viewDetail">Xem chi tiết</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Tech Stack & Architecture -->
+    <section id="stack" class="section container">
+      <div class="stack-panel neu-card">
+        <div class="stack-info">
+          <span class="section-tag neu-inset-sm" data-i18n="stack.tag">Hệ sinh thái kỹ thuật</span>
+          <h2 class="section-title" data-i18n="stack.title">Chuẩn mực kỹ thuật &amp; Hiệu suất</h2>
+          <p class="section-subtitle" data-i18n="stack.subtitle">Mỗi sản phẩm tại nguyenthannew.tech đều được tối ưu về bảo mật, tốc độ phản hồi và khả năng mở rộng.</p>
+        </div>
+
+        <div class="stack-pills">
+          <span class="stack-pill neu-out-sm">TypeScript / JS</span>
+          <span class="stack-pill neu-out-sm">HTML5 &amp; Soft UI CSS</span>
+          <span class="stack-pill neu-out-sm">Node.js / Edge API</span>
+          <span class="stack-pill neu-out-sm">Kotlin &amp; Compose</span>
+          <span class="stack-pill neu-out-sm">Docker &amp; CI/CD</span>
+          <span class="stack-pill neu-out-sm">Local LLM &amp; DSP</span>
+          <span class="stack-pill neu-out-sm">PostgreSQL / Redis</span>
+          <span class="stack-pill neu-out-sm">Cloudflare Edge</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container">
+      <div class="contact-card neu-card">
+        <div class="contact-left">
+          <span class="section-tag neu-inset-sm" data-i18n="contact.tag">Kết nối trực tiếp</span>
+          <h2 class="section-title" data-i18n="contact.title">Bắt đầu dự án cùng nguyenthannew.tech</h2>
+          <p class="section-subtitle" data-i18n="contact.subtitle">Gửi yêu cầu thiết kế web, xây dựng hệ thống hoặc tích hợp AI. Phản hồi nhanh trong 24 giờ.</p>
+
+          <div class="contact-channels">
+            <div class="channel-item neu-out-sm">
+              <span class="channel-icon neu-circle-sm">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </span>
+              <div>
+                <small>Email</small>
+                <strong>contact@nguyenthannew.tech</strong>
+              </div>
+            </div>
+
+            <div class="channel-item neu-out-sm">
+              <span class="channel-icon neu-circle-sm">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </span>
+              <div>
+                <small>Domain</small>
+                <strong>https://nguyenthannew.tech</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="neu-field-group">
+            <div class="neu-input-box neu-inset">
+              <input type="text" id="contactName" class="neu-input" placeholder=" " required />
+              <label for="contactName" class="neu-float-label" data-i18n="contact.nameLabel">Tên của bạn</label>
+              <span class="focus-line"></span>
+            </div>
+          </div>
+
+          <div class="neu-field-group">
+            <div class="neu-input-box neu-inset">
+              <input type="email" id="contactEmail" class="neu-input" placeholder=" " required />
+              <label for="contactEmail" class="neu-float-label" data-i18n="contact.emailLabel">Email liên hệ</label>
+              <span class="focus-line"></span>
+            </div>
+          </div>
+
+          <div class="neu-field-group">
+            <div class="neu-input-box neu-inset neu-textarea-box">
+              <textarea id="contactMsg" class="neu-input neu-textarea" rows="3" placeholder=" " required></textarea>
+              <label for="contactMsg" class="neu-float-label" data-i18n="contact.msgLabel">Nội dung trao đổi</label>
+              <span class="focus-line"></span>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-neu btn-neu-submit" data-i18n="contact.sendBtn">Gửi tin nhắn</button>
+          <div class="auth-feedback" id="contactFeedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer container">
+    <div class="footer-box neu-out-sm">
+      <p class="footer-copy">© 2026 <strong>nguyenthannew.tech</strong>. <span data-i18n="footer.rights">Thiết kế theo phong cách Neumorphism Soft UI.</span></p>
+      <div class="footer-links">
+        <a href="#home" data-i18n="nav.home">Trang chủ</a>
+        <a href="#services" data-i18n="nav.services">Giải pháp</a>
+        <a href="#projects" data-i18n="nav.projects">Dự án</a>
+        <a href="#portal" data-i18n="nav.portal">Đăng nhập</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden aria-hidden="true">
+    <div class="modal-card neu-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close neu-circle-sm" id="modalCloseBtn" aria-label="Close modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <span class="project-cat neu-inset-xs" id="modalCategory">Web &amp; Cloud</span>
+      <h3 class="modal-title" id="modalTitle">Project Title</h3>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-highlights neu-inset" id="modalHighlights"></div>
+      <div class="modal-actions">
+        <a href="#contact" class="btn-neu btn-neu-accent" id="modalContactBtn" data-i18n="modal.inquire">Yêu cầu tư vấn</a>
+        <button type="button" class="btn-neu" id="modalDismissBtn" data-i18n="modal.close">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Global Toast -->
+  <div class="toast-neu neu-out-sm" id="globalToast" role="status" aria-live="polite"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
